@@ -1,3 +1,4 @@
+import utils.session
 def printAnswers(numbersss, finalAnswer):
     if finalAnswer <= 100:
         print(numbersss[finalAnswer], end="")
